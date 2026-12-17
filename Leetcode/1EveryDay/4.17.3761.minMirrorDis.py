@@ -1,4 +1,6 @@
 from typing import List
+
+
 class Solution:
     def minMirrorPairDistance(self, nums: List[int]) -> int:
         res = inf
@@ -8,7 +10,7 @@ class Solution:
         for i in range(n):
             revn.append(int(str(nums[i])[::-1]))
         # 0 == nums[j] - revn[i]
-        for j , x in enumerate(nums):
+        for j, x in enumerate(nums):
             if x in last_ind:
                 res = min(res, j - last_ind[x])
 
