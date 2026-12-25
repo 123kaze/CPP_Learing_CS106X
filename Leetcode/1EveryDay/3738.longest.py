@@ -6,8 +6,8 @@
 如果数组中的每个元素都大于或等于其前一个元素（如果存在），则称该数组为 非递减 的。
 """
 
-from typing import List
 from functools import cache
+from typing import List
 
 
 class Solution:
@@ -39,8 +39,8 @@ s = Solution()
 print(s.longestSubarray([8, -8]))
 
 
-from typing import List
 from functools import cache
+from typing import List
 
 
 class Solution:
